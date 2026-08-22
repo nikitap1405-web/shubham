@@ -3,3 +3,6 @@ emoji
 type option
 colour
 vibrant
+pdf.files
+image creations
+video edit
